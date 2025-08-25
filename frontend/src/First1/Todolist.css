@@ -1,0 +1,175 @@
+/* Main app container */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f9fafb;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* White box container */
+.todo-box {
+  width: 100%;
+  max-width: 600px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+/* Header */
+.todo-box header h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #1f2937;
+}
+
+.todo-box header p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+/* Input row */
+.input-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.input-row button {
+  padding: 10px 16px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.input-row button:hover {
+  background: #4338ca;
+}
+
+/* Filter row */
+.filter-row {
+  margin-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.filter-row button {
+  background: none;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.filter-row button.active {
+  background: #e0e7ff;
+  color: #4338ca;
+}
+
+/* Task list */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 16px;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #f3f4f6;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.task-text span {
+  font-size: 14px;
+  color: #111827;
+}
+
+.task-text span.completed {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.task-text small {
+  display: block;
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+/* Buttons for task actions */
+.task-actions button {
+  border: none;
+  background: none;
+  padding: 4px 8px;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.task-actions button:hover {
+  background: #f3f4f6;
+}
+
+.task-actions .delete {
+  color: #dc2626;
+}
+
+/* Footer */
+footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+footer button {
+  border: none;
+  background: none;
+  padding: 4px 8px;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+footer button:hover {
+  background: #f3f4f6;
+}
+
+footer .delete {
+  color: #dc2626;
+}
+
+/* Empty state */
+.empty {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 14px;
+  padding: 20px 0;
+}
